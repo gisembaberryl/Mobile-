@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Mobile 
+    App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <span class="tag">— today</span>
+        <span class="count" id="taskCount">0 tasks</span>
+      </div>
+      <h1 class="title">Do It<span class="dot">.</span></h1>
+      <p class="subtitle">Stop thinking. Start doing.</p>
+    </header>
+
+    <div class="input-row">
+      <input type="text" id="taskInput" placeholder="What needs doing?" maxlength="80" autocomplete="off"/>
+      <button id="addBtn" onclick="addTask()">+</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" onclick="setFilter('all', this)">All</button>
+      <button class="filter-btn" onclick="setFilter('active', this)">Active</button>
+      <button class="filter-btn" onclick="setFilter('done', this)">Done</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="footer" id="footer" style="display:none;">
+      <span id="leftCount"></span>
+      <button class="clear-btn" onclick="clearDone()">Clear done</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
